@@ -28,7 +28,7 @@ BEGIN
     END IF;
       
     -- Abre o arquivo para escrita
-    v_file := UTL_FILE.fopen('BACKLGRS_GENERATING', 'Ext_Bklgrs_Ofertas_'||v_tipoagrup||'.csv', 'w', 32767);
+    v_file := UTL_FILE.fopen('BACKLGRS', 'Ext_Bklgrs_Ofertas_'||v_tipoagrup||'.csv', 'w', 32767);
 
     -- Pega o nome das colunas para inserir no cabecalho pq tenho preguica
     SELECT LISTAGG(COLUMN_NAME,';') WITHIN GROUP (ORDER BY COLUMN_ID)
